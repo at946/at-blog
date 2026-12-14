@@ -109,6 +109,10 @@
 				"score": 0.7987888539831468
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7905867803314812
+			},
+			{
 				"slug": "20221009-i-found-we-do-not-do-scrum",
 				"score": 0.785522366832228
 			},
@@ -119,10 +123,6 @@
 			{
 				"slug": "20211124-listening-to-agile-japan-day-one-keynote-speech",
 				"score": 0.7803664578909856
-			},
-			{
-				"slug": "20260614-lets-break-free-from-the-curse-of-retrospectives",
-				"score": 0.7734580506281161
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -823,6 +823,10 @@
 				"score": 0.8089360665701155
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.8005195210286056
+			},
+			{
 				"slug": "20231122-preparation-for-facilitation",
 				"score": 0.7975687833696987
 			},
@@ -833,10 +837,6 @@
 			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.7911132498302648
-			},
-			{
-				"slug": "20250704-conference-report-developer-productivity-report",
-				"score": 0.7904122461188783
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -1086,12 +1086,12 @@
 				"score": 0.7709730497661226
 			},
 			{
-				"slug": "20211029-discuss-discussion",
-				"score": 0.767477096695922
+				"slug": "20261214-agile-project-management",
+				"score": 0.7677532578048032
 			},
 			{
-				"slug": "20211021-fact-of-teams-to-want-a-team-to-know",
-				"score": 0.761155017787858
+				"slug": "20211029-discuss-discussion",
+				"score": 0.767477096695922
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -1278,6 +1278,10 @@
 		"slug": "20221009-i-found-we-do-not-do-scrum",
 		"similarArticles": [
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.836339592564372
+			},
+			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.8319671251263785
 			},
@@ -1292,10 +1296,6 @@
 			{
 				"slug": "20241129-01",
 				"score": 0.8171297656549903
-			},
-			{
-				"slug": "20230307-five-books-to-get-you-out-of-doing-scrum-in-the-atmosphere",
-				"score": 0.8109379776596437
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -1588,6 +1588,10 @@
 				"score": 0.8425741438662325
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7910575436570535
+			},
+			{
 				"slug": "20260614-lets-break-free-from-the-curse-of-retrospectives",
 				"score": 0.7903775648184103
 			},
@@ -1598,10 +1602,6 @@
 			{
 				"slug": "20230601-how-to-beat-a-fake-scrum",
 				"score": 0.7878101227514505
-			},
-			{
-				"slug": "20241129-01",
-				"score": 0.7866142416923404
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -1651,8 +1651,8 @@
 				"score": 0.7929733799992917
 			},
 			{
-				"slug": "20211029-discuss-discussion",
-				"score": 0.7836564455479945
+				"slug": "20261214-agile-project-management",
+				"score": 0.7872508694508964
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -1804,8 +1804,8 @@
 				"score": 0.7318158047861305
 			},
 			{
-				"slug": "20230601-how-to-beat-a-fake-scrum",
-				"score": 0.6919520054312297
+				"slug": "20261214-agile-project-management",
+				"score": 0.705645453618572
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -2055,12 +2055,12 @@
 				"score": 0.8132520085844129
 			},
 			{
-				"slug": "20250121-01",
-				"score": 0.8021331279563461
+				"slug": "20261214-agile-project-management",
+				"score": 0.8089409978120541
 			},
 			{
-				"slug": "20211029-discuss-discussion",
-				"score": 0.7901266024050555
+				"slug": "20250121-01",
+				"score": 0.8021331279563461
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -2557,6 +2557,10 @@
 				"score": 0.8086140970124682
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7938412279847954
+			},
+			{
 				"slug": "20211029-discuss-discussion",
 				"score": 0.7905691513918018
 			},
@@ -2567,10 +2571,6 @@
 			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.7801179477279703
-			},
-			{
-				"slug": "20240625-my-learning-habits",
-				"score": 0.7789013534138299
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -2667,12 +2667,12 @@
 				"score": 0.7841989385065935
 			},
 			{
-				"slug": "20251023-autonomous-teams",
-				"score": 0.7768417592910323
+				"slug": "20261214-agile-project-management",
+				"score": 0.7794449909342498
 			},
 			{
-				"slug": "20211029-discuss-discussion",
-				"score": 0.7766008487008487
+				"slug": "20251023-autonomous-teams",
+				"score": 0.7768417592910323
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -3224,16 +3224,16 @@
 				"score": 0.7865652598756984
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7678362519023343
+			},
+			{
 				"slug": "20261117-whats-the-project-management",
 				"score": 0.7534847114883826
 			},
 			{
 				"slug": "20240621-team-buildinng-is-to-continue-to-build-an-environment-and-a-relationship-to-work-together-for-shared-goals",
 				"score": 0.7525347630001189
-			},
-			{
-				"slug": "20250128-01",
-				"score": 0.7491294163737259
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -3981,6 +3981,10 @@
 		"slug": "20241129-01",
 		"similarArticles": [
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.8648195372742977
+			},
+			{
 				"slug": "20250614-video-for-scrum-fest-kanazawa-2025",
 				"score": 0.8397756750804477
 			},
@@ -3995,10 +3999,6 @@
 			{
 				"slug": "20240509-prospect-and-target",
 				"score": 0.8012012670292912
-			},
-			{
-				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
-				"score": 0.8006318127214641
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -4405,8 +4405,8 @@
 				"score": 0.745888916665113
 			},
 			{
-				"slug": "20240311-my-three-favorite-reflection-frameworks",
-				"score": 0.7321592078428087
+				"slug": "20261214-agile-project-management",
+				"score": 0.7364245664639387
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -5723,16 +5723,16 @@
 				"score": 0.7953982335824655
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.793444346974866
+			},
+			{
 				"slug": "20230129-a-place-for-chit-chat-rather-than-time-for-chit-chat",
 				"score": 0.7918425533536575
 			},
 			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.787028579147061
-			},
-			{
-				"slug": "20211029-discuss-discussion",
-				"score": 0.7861090715527641
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -5829,12 +5829,12 @@
 				"score": 0.7973578299957261
 			},
 			{
-				"slug": "20250829-scrum-masters-with-individual-psychology",
-				"score": 0.7753299255923077
+				"slug": "20261214-agile-project-management",
+				"score": 0.7906759315970214
 			},
 			{
-				"slug": "20230601-how-to-beat-a-fake-scrum",
-				"score": 0.7730245137573272
+				"slug": "20250829-scrum-masters-with-individual-psychology",
+				"score": 0.7753299255923077
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -6445,8 +6445,8 @@
 				"score": 0.7359696482755118
 			},
 			{
-				"slug": "20261003-thinking-about-the-team-building",
-				"score": 0.7149148235610303
+				"slug": "20261214-agile-project-management",
+				"score": 0.7284163926073779
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -6539,16 +6539,16 @@
 				"score": 0.796524289939917
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.792966491153087
+			},
+			{
 				"slug": "20230129-a-place-for-chit-chat-rather-than-time-for-chit-chat",
 				"score": 0.7915228920265215
 			},
 			{
 				"slug": "20231202-scrum-masters-also-need-leadership-other-than-servant-leadership",
 				"score": 0.7908290865759231
-			},
-			{
-				"slug": "20230301-how-to-get-more-effective-feedback-in-sprint-review",
-				"score": 0.7903775648184103
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7053,12 +7053,12 @@
 				"score": 0.7847229345970663
 			},
 			{
-				"slug": "20240824-02",
-				"score": 0.7805338352740196
+				"slug": "20261214-agile-project-management",
+				"score": 0.7806406066842324
 			},
 			{
-				"slug": "20240622-02",
-				"score": 0.7782542158589634
+				"slug": "20240824-02",
+				"score": 0.7805338352740196
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7151,16 +7151,16 @@
 				"score": 0.8308185546085456
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.8216410525866474
+			},
+			{
 				"slug": "20230601-how-to-beat-a-fake-scrum",
 				"score": 0.8150527629352665
 			},
 			{
 				"slug": "20250829-scrum-masters-with-individual-psychology",
 				"score": 0.8118680293479674
-			},
-			{
-				"slug": "20261120-two-loops-in-scrum",
-				"score": 0.8107224749399607
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7504,6 +7504,10 @@
 				"score": 0.781962651100758
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7690765498925026
+			},
+			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.7687782004348722
 			},
@@ -7514,10 +7518,6 @@
 			{
 				"slug": "20221009-i-found-we-do-not-do-scrum",
 				"score": 0.7563177967817607
-			},
-			{
-				"slug": "20211213-a4-guideline-for-feedback-at-netflix-seems-good",
-				"score": 0.7514136261443215
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7606,6 +7606,10 @@
 				"score": 0.7842002262304884
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7808587376283198
+			},
+			{
 				"slug": "20261015-smart-goals-and-relative-evaluation",
 				"score": 0.7677596296200292
 			},
@@ -7616,10 +7620,6 @@
 			{
 				"slug": "20211124-listening-to-agile-japan-day-one-keynote-speech",
 				"score": 0.7612525584958405
-			},
-			{
-				"slug": "20260614-lets-break-free-from-the-curse-of-retrospectives",
-				"score": 0.7611402005276864
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7708,6 +7708,10 @@
 				"score": 0.7953982335824655
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.7953011797136119
+			},
+			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.7929618015453511
 			},
@@ -7718,10 +7722,6 @@
 			{
 				"slug": "20211021-fact-of-teams-to-want-a-team-to-know",
 				"score": 0.787126787399875
-			},
-			{
-				"slug": "20251120-lean-coffee-on-notion",
-				"score": 0.7837295214149566
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7755,6 +7755,10 @@
 		"slug": "20261117-whats-the-project-management",
 		"similarArticles": [
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.8911168751046957
+			},
+			{
 				"slug": "20241129-01",
 				"score": 0.7929076320979752
 			},
@@ -7769,10 +7773,6 @@
 			{
 				"slug": "20261015-smart-goals-and-relative-evaluation",
 				"score": 0.781962651100758
-			},
-			{
-				"slug": "20220113-memo-for-north-star-metric",
-				"score": 0.7770918132662177
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7814,16 +7814,16 @@
 				"score": 0.8107224749399607
 			},
 			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.779588479639266
+			},
+			{
 				"slug": "20230307-five-books-to-get-you-out-of-doing-scrum-in-the-atmosphere",
 				"score": 0.7787162795068165
 			},
 			{
 				"slug": "20221009-i-found-we-do-not-do-scrum",
 				"score": 0.7756711087792277
-			},
-			{
-				"slug": "20231123-read-the-book-kokoro",
-				"score": 0.7728257057726916
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7901,6 +7901,57 @@
 			{
 				"slug": "20250328-01",
 				"score": 0.50315561248074
+			}
+		]
+	},
+	{
+		"slug": "20261214-agile-project-management",
+		"similarArticles": [
+			{
+				"slug": "20261117-whats-the-project-management",
+				"score": 0.8911168751046957
+			},
+			{
+				"slug": "20241129-01",
+				"score": 0.8648195372742977
+			},
+			{
+				"slug": "20221009-i-found-we-do-not-do-scrum",
+				"score": 0.836339592564372
+			},
+			{
+				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
+				"score": 0.8216410525866474
+			},
+			{
+				"slug": "20230601-how-to-beat-a-fake-scrum",
+				"score": 0.8089409978120541
+			}
+		],
+		"differentPerspectiveArticles": [
+			{
+				"slug": "20260523-do-not-take-perception-metrics-at-face-value",
+				"score": 0.5462799477450888
+			},
+			{
+				"slug": "20240709-rice-cultivation-retrospective",
+				"score": 0.5461607957387136
+			},
+			{
+				"slug": "20211012-the-project-progressed-when-we-stop-the-meeting-to-share-the-progress-of-the-project",
+				"score": 0.5439387163061332
+			},
+			{
+				"slug": "20230507-you-should-be-prudent-to-introduce-facilitation-shift-system",
+				"score": 0.5280185667138492
+			},
+			{
+				"slug": "20250718-i-want-to-aim-for-non-producibility",
+				"score": 0.5271895907621981
+			},
+			{
+				"slug": "20251231-inputs-and-outputs-in-2025",
+				"score": 0.523419492062483
 			}
 		]
 	}
