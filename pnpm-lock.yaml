@@ -193,7 +193,7 @@ importers:
         version: 7.1.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.2(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
       '@fontsource/zen-kaku-gothic-new':
         specifier: ^5.2.7
-        version: 5.3.1
+        version: 5.3.2
       '@google/genai':
         specifier: ^3.0.0
         version: 3.6.1
@@ -895,8 +895,8 @@ packages:
   '@expressive-code/plugin-text-markers@0.44.4':
     resolution: {integrity: sha512-cfjqsNh4oYikxFeylXKhZ0BxvrwIIztu+g5JFFObYMO3YTmHwv66DrHCh91wTgTGz0q4+Tj/iTIYkngqCpX0Cg==}
 
-  '@fontsource/zen-kaku-gothic-new@5.3.1':
-    resolution: {integrity: sha512-L69mE6bkzeVK3UdTenxOmCIWvTwMxohJRNm1dAj+W+UiCULQ91b7M77ENVw+pjGmFL6zKPFYFeH3g8x2ugAJNw==}
+  '@fontsource/zen-kaku-gothic-new@5.3.2':
+    resolution: {integrity: sha512-D4UUDvElaDcuuMmVooVkwfYOOsEl56T/W2DG7hj0YhM8telEXJVULVIzAg3ZEMkTHfN4QOVEvfrn47GOeSsmpQ==}
 
   '@google/genai@3.6.1':
     resolution: {integrity: sha512-DQIkZkl+VoZc+RUSaJ41vRuywjQDpP0t/oUf5/ddQhNW6JsPjVULW2EgHmuJ1mrr6ACtrmUdPlqtNXF1yfKySg==}
@@ -4303,7 +4303,7 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.44.4
 
-  '@fontsource/zen-kaku-gothic-new@5.3.1': {}
+  '@fontsource/zen-kaku-gothic-new@5.3.2': {}
 
   '@google/genai@3.6.1':
     dependencies:
