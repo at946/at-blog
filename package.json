@@ -39,7 +39,7 @@
 		"astro-icon": "^1.1.5",
 		"dotenv": "^18.0.0",
 		"fast-glob": "^3.3.3",
-		"globby": "^16.2.0",
+		"globby": "^17.0.0",
 		"gray-matter": "^4.0.3",
 		"lefthook": "^2.1.9",
 		"markdownlint-cli2": "^0.24.0",
