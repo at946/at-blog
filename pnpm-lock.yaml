@@ -225,8 +225,8 @@ importers:
         specifier: ^0.44.0
         version: 0.44.4(astro@7.5.2(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       budoux:
-        specifier: ^0.10.0
-        version: 0.10.5
+        specifier: ^0.11.0
+        version: 0.11.0
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -2032,8 +2032,8 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  budoux@0.10.5:
-    resolution: {integrity: sha512-OpW3vYMtCd+V90ItkUNhvkF0y/R8wTm2xyg350RK65u5kdkwXht1ZWvX/9iCzhZ1ahIHGtiS+uY50JaTg3W98g==}
+  budoux@0.11.0:
+    resolution: {integrity: sha512-pLQPJgsA+q18LrR04oJVNoWgPAlPiNJnHXniruknsACfs9HtR1PekkfLen59XZfdOtqtWerlAsE2XH5EJ4CTbw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -5254,7 +5254,7 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  budoux@0.10.5:
+  budoux@0.11.0:
     dependencies:
       commander: 15.1.0
       linkedom: 0.18.15
