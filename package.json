@@ -49,6 +49,7 @@
 		"typescript": "^6.0.3"
 	},
 	"dependencies": {
+		"@astro-community/astro-embed-link-preview": "^0.3.1",
 		"@astro-community/astro-embed-twitter": "^0.5.11",
 		"@astrojs/markdoc": "^2.0.0",
 		"@astrojs/react": "^7.0.0",

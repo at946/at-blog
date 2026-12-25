@@ -1,3 +1,4 @@
+import { linkPreview } from '@/utils/mdoc/schema/link-preview.mdoc';
 import { tweetEmbed } from '@/utils/mdoc/schema/tweet-embed.mdoc';
 import { amazonLink } from './schema/amazon-link.mdoc';
 import { details } from './schema/details.mdoc';
@@ -28,6 +29,7 @@ export const config = {
 		image,
 		inlineMath,
 		linkCard,
+		linkPreview,
 		math,
 		ogpLink,
 		quote,
