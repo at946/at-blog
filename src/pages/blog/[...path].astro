@@ -24,11 +24,12 @@ const { path } = Astro.params as Params;
 const entry = (await getEntry('blog', path)) as CollectionEntry<'blog'>;
 const { data, body } = entry;
 const { Content } = await render(entry);
+const hasTweet: boolean = body?.includes('{% tweet') ?? false;
 
 const plainText: string = normalizeMarkdoc(body || '');
 const beginning: string = plainText.slice(0, 199);
 const readingTime: number = estimateReadingTime(plainText.length);
 ---
-<PostLayout content={data} description={beginning} id={path} readingTime={readingTime}>
+<PostLayout content={data} description={beginning} id={path} readingTime={readingTime} hasTweet={hasTweet}>
 	<Content />
 </PostLayout>

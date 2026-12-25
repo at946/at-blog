@@ -1,3 +1,4 @@
+import { tweetEmbed } from '@/utils/mdoc/schema/tweet-embed.mdoc';
 import { amazonLink } from './schema/amazon-link.mdoc';
 import { details } from './schema/details.mdoc';
 import { docswellEmbed } from './schema/docswell-embed.mdoc';
@@ -33,5 +34,6 @@ export const config = {
 		slideshare: slideshareEmbed,
 		speakerdeck: speakerdeckEmbed,
 		youtube: youtubeEmbed,
+		tweet: tweetEmbed,
 	},
 };

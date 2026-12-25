@@ -1,0 +1,13 @@
+---
+import { Tweet } from '@astro-community/astro-embed-twitter';
+
+interface Props {
+	id: string;
+}
+
+const { id } = Astro.props;
+---
+
+<div class="flex justify-center">
+  <Tweet id={id} />
+</div>
