@@ -11,8 +11,32 @@ const { id } = Astro.props;
 <div
   class:list={[
     'flex justify-center',
-    'my-10',
+    'my-10 py-5',
   ]}
+  style={{
+    '--link-preview-width': '100%',
+    '--link-preview-padding-inline': '1rem',
+    '--link-preview-padding-block': '1em',
+    '--link-preview-corners': '.5rem',
+    // '--link-preview-description-lines': 3,
+  }}
 >
   <LinkPreview id={id} />
 </div>
+
+<style>
+  :global(.link-preview) {
+    border-width: 2px;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  }
+
+  :global(.link-preview img) {
+    border-top-left-radius: 0!important;
+    border-top-right-radius: 0 !important;
+}
+
+  :global(.link-preview__description) {
+    display: none!important;
+  }
+</style>
