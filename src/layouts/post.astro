@@ -15,9 +15,10 @@ interface Props {
 	description: string;
 	id: string;
 	readingTime: number;
+	hasTweet: boolean;
 }
 
-const { content, description, id, readingTime } = Astro.props;
+const { content, description, id, readingTime, hasTweet } = Astro.props;
 
 const similarityList = similarityListJson.find((item) => item.slug === id);
 const similarArticles: CollectionEntry<'blog'>[] = (
@@ -40,6 +41,9 @@ const differentPerspectives: CollectionEntry<'blog'>[] = (
 <html lang="ja">
   <head>
     <BaseHead pageTitle={content.title} description={description} imagePath={`/og-images/${id}.png`} twitterCard='summary_large_image' />
+		{ hasTweet && (
+			<script async src="https://platform.twitter.com/widgets.js"></script>
+		) }
   </head>
   <PostMainLayout>
     <PostHeader title={content.title} publicationDate={content.publicationDate} readingTime={readingTime} tags={content.tags} class="mb-4" data-pagefind-body />
