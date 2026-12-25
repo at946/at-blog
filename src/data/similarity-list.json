@@ -1912,8 +1912,8 @@
 		],
 		"differentPerspectiveArticles": [
 			{
-				"slug": "20230113-participation-report-for-rsgt2023",
-				"score": 0.5841168117959102
+				"slug": "20261226-finish-reading-all-the-companys-advent-calendar",
+				"score": 0.5830202834118164
 			},
 			{
 				"slug": "20250328-01",
@@ -2371,8 +2371,8 @@
 		],
 		"differentPerspectiveArticles": [
 			{
-				"slug": "20261003-thinking-about-the-team-building",
-				"score": 0.5074982287740498
+				"slug": "20261226-finish-reading-all-the-companys-advent-calendar",
+				"score": 0.5064435293905327
 			},
 			{
 				"slug": "20250510-02",
@@ -7952,6 +7952,57 @@
 			{
 				"slug": "20251231-inputs-and-outputs-in-2025",
 				"score": 0.523419492062483
+			}
+		]
+	},
+	{
+		"slug": "20261226-finish-reading-all-the-companys-advent-calendar",
+		"similarArticles": [
+			{
+				"slug": "20240426-why-i-do-personal-development",
+				"score": 0.6708547192320062
+			},
+			{
+				"slug": "20241227-02",
+				"score": 0.6708506907477607
+			},
+			{
+				"slug": "20261003-thinking-about-the-team-building",
+				"score": 0.665827243683718
+			},
+			{
+				"slug": "20261015-smart-goals-and-relative-evaluation",
+				"score": 0.6634474680715231
+			},
+			{
+				"slug": "20211029-discuss-discussion",
+				"score": 0.6629291038923469
+			}
+		],
+		"differentPerspectiveArticles": [
+			{
+				"slug": "20230507-you-should-be-prudent-to-introduce-facilitation-shift-system",
+				"score": 0.5295203444123021
+			},
+			{
+				"slug": "20211012-the-project-progressed-when-we-stop-the-meeting-to-share-the-progress-of-the-project",
+				"score": 0.5282865959504125
+			},
+			{
+				"slug": "20250328-01",
+				"score": 0.5183892544337402
+			},
+			{
+				"slug": "20230930-our-time-melt-when-we-do-mobing-anyway",
+				"score": 0.5136565594227618
+			},
+			{
+				"slug": "20240418-detect-console-error-messages-with-page-object-model-in-playwright",
+				"score": 0.5097031720205243
+			},
+			{
+				"slug": "20230920-what-is-normal-for-you-is-amazing-for-someone-else",
+				"score": 0.5064435293905327
 			}
 		]
 	}
