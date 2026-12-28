@@ -53,7 +53,7 @@
 		"@astro-community/astro-embed-twitter": "^0.5.11",
 		"@astrojs/markdoc": "^2.0.0",
 		"@astrojs/react": "^7.0.0",
-		"@fontsource/zen-kaku-gothic-new": "^5.2.7",
+		"@fontsource/zen-kaku-gothic-new": "^6.0.0",
 		"@google/genai": "^3.0.0",
 		"@iconify-json/cib": "^1.2.3",
 		"@iconify-json/fa6-brands": "^1.2.6",
