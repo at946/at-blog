@@ -937,8 +937,8 @@
 				"score": 0.7318229633696649
 			},
 			{
-				"slug": "20230318-just-talk-reflection-is-good",
-				"score": 0.726302988987443
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7264156283872688
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -3289,10 +3289,6 @@
 		],
 		"differentPerspectiveArticles": [
 			{
-				"slug": "20250510-02",
-				"score": 0.506957450300828
-			},
-			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.5051772078888584
 			},
@@ -3311,6 +3307,10 @@
 			{
 				"slug": "20230601-how-to-beat-a-fake-scrum",
 				"score": 0.5006316305041258
+			},
+			{
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.5003471658601792
 			}
 		]
 	},
@@ -4338,6 +4338,10 @@
 		"slug": "20241227-02",
 		"similarArticles": [
 			{
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.8428125189548217
+			},
+			{
 				"slug": "20250313-01",
 				"score": 0.7785331271599087
 			},
@@ -4352,10 +4356,6 @@
 			{
 				"slug": "20240623-scrum-fest-osaka-2024-kanagawa-track-speaker-report",
 				"score": 0.7645269391983041
-			},
-			{
-				"slug": "20250121-01",
-				"score": 0.7618745496006966
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -5205,6 +5205,10 @@
 		"slug": "20250704-conference-report-developer-productivity-report",
 		"similarArticles": [
 			{
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.8010870746734846
+			},
+			{
 				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
 				"score": 0.7914305105190522
 			},
@@ -5219,10 +5223,6 @@
 			{
 				"slug": "20230826-02",
 				"score": 0.775924401524128
-			},
-			{
-				"slug": "20250614-video-for-scrum-fest-kanazawa-2025",
-				"score": 0.7746929055640225
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -5668,6 +5668,10 @@
 				"score": 0.7513850016472637
 			},
 			{
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7427170552604019
+			},
+			{
 				"slug": "20231123-read-the-book-kokoro",
 				"score": 0.7415134481202673
 			},
@@ -5678,10 +5682,6 @@
 			{
 				"slug": "20250704-conference-report-developer-productivity-report",
 				"score": 0.7370274969901371
-			},
-			{
-				"slug": "20211213-a4-guideline-for-feedback-at-netflix-seems-good",
-				"score": 0.7289760309567985
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -5833,8 +5833,8 @@
 				"score": 0.7906759315970214
 			},
 			{
-				"slug": "20250829-scrum-masters-with-individual-psychology",
-				"score": 0.7753299255923077
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7789712432506087
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -5931,12 +5931,12 @@
 				"score": 0.7379991126164186
 			},
 			{
-				"slug": "20261002-what-is-good-teams-at-katariba",
-				"score": 0.6671302849549318
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7010293461416567
 			},
 			{
-				"slug": "20241227-02",
-				"score": 0.6610625378264722
+				"slug": "20261002-what-is-good-teams-at-katariba",
+				"score": 0.6671302849549318
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -6496,8 +6496,8 @@
 				"score": 0.7760198032685615
 			},
 			{
-				"slug": "20261113-appropriate-team-size-in-ai-era",
-				"score": 0.7695743471286233
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7702002344214907
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7516,8 +7516,8 @@
 				"score": 0.7677596296200292
 			},
 			{
-				"slug": "20221009-i-found-we-do-not-do-scrum",
-				"score": 0.7563177967817607
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7606229496646442
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7873,8 +7873,8 @@
 				"score": 0.6736002993637216
 			},
 			{
-				"slug": "20261113-appropriate-team-size-in-ai-era",
-				"score": 0.6687314715416429
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.6716287151600739
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -7959,6 +7959,10 @@
 		"slug": "20261226-finish-reading-all-the-companys-advent-calendar",
 		"similarArticles": [
 			{
+				"slug": "20261230-input-and-output-in-2026",
+				"score": 0.7095596650417837
+			},
+			{
 				"slug": "20240426-why-i-do-personal-development",
 				"score": 0.6708547192320062
 			},
@@ -7973,10 +7977,6 @@
 			{
 				"slug": "20261015-smart-goals-and-relative-evaluation",
 				"score": 0.6634474680715231
-			},
-			{
-				"slug": "20211029-discuss-discussion",
-				"score": 0.6629291038923469
 			}
 		],
 		"differentPerspectiveArticles": [
@@ -8003,6 +8003,57 @@
 			{
 				"slug": "20230920-what-is-normal-for-you-is-amazing-for-someone-else",
 				"score": 0.5064435293905327
+			}
+		]
+	},
+	{
+		"slug": "20261230-input-and-output-in-2026",
+		"similarArticles": [
+			{
+				"slug": "20241227-02",
+				"score": 0.8428125189548217
+			},
+			{
+				"slug": "20250704-conference-report-developer-productivity-report",
+				"score": 0.8010870746734846
+			},
+			{
+				"slug": "20261214-agile-project-management",
+				"score": 0.794291448118469
+			},
+			{
+				"slug": "20221009-i-found-we-do-not-do-scrum",
+				"score": 0.7919035571008214
+			},
+			{
+				"slug": "20260828-what-does-a-scrum-master-bring-to-a-team",
+				"score": 0.7880078936184979
+			}
+		],
+		"differentPerspectiveArticles": [
+			{
+				"slug": "20250718-i-want-to-aim-for-non-producibility",
+				"score": 0.5384447104641592
+			},
+			{
+				"slug": "20240606-focus-on-done-over-doing",
+				"score": 0.5283438109018606
+			},
+			{
+				"slug": "20230930-our-time-melt-when-we-do-mobing-anyway",
+				"score": 0.5279572016583296
+			},
+			{
+				"slug": "20211012-the-project-progressed-when-we-stop-the-meeting-to-share-the-progress-of-the-project",
+				"score": 0.5208338172614182
+			},
+			{
+				"slug": "20230507-you-should-be-prudent-to-introduce-facilitation-shift-system",
+				"score": 0.519379394503073
+			},
+			{
+				"slug": "20240520-i-dont-use-the-word-of-normally",
+				"score": 0.5003471658601792
 			}
 		]
 	}
